@@ -39,7 +39,7 @@ public class JavaProject {
             try {
                 choice = sc.nextInt();
             } catch (Exception e) {
-                System.out.println("❌ Invalid input!");
+                System.out.println("Invalid input");
                 sc.nextLine();
                 continue;
             }
@@ -49,7 +49,7 @@ public class JavaProject {
                 int id = sc.nextInt();
 
                 if (marksMap.containsKey(id)) {
-                    System.out.println("❌ Student with this ID already exists");
+                    System.out.println("Student with this ID already exists");
                     continue;
                 }
 
@@ -64,12 +64,12 @@ public class JavaProject {
                 students.add(s);
                 marksMap.put(id, marks);
 
-                System.out.println("✅ Student Added Successfully");
+                System.out.println("Student Added Successfully");
 
             } 
             else if (choice == 2) {
                 if (students.isEmpty()) {
-                    System.out.println("❌ No students found");
+                    System.out.println("No students found");
                 } else {
                     System.out.println("\nID | NAME | MARKS");
                     for (Student s : students) {
@@ -84,22 +84,22 @@ public class JavaProject {
                 boolean found = false;
                 for (Student s : students) {
                     if (s.id == id) {
-                        System.out.println("✅ Student Found:");
+                        System.out.println("Student Found:");
                         s.display();
                         found = true;
                         break;
                     }
                 }
                 if (!found) {
-                    System.out.println("❌ Student not found");
+                    System.out.println("Student not found");
                 }
             } 
             else if (choice == 4) {
-                System.out.println("🚀 Program Ended. Best of Luck!");
+                System.out.println("Program Ended. Best of Luck!");
                 break;
             } 
             else {
-                System.out.println("❌ Wrong choice");
+                System.out.println("Wrong choice");
             }
         }
         sc.close();
